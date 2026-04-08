@@ -1,128 +1,117 @@
-# BaseConversion-Numbers
-# 🔢 Base Converter + Number Facts Website
+# 🔢 Base Conversion Project
 
-A simple and interactive web application that allows users to:
-
-*  Convert numbers from one base to another (Binary, Decimal, Octal, Hex, etc.)
-*  Get a random interesting fact about the converted number
+🚀 **Live Demo:**
+👉 https://timely-donut-bb0e44.netlify.app/
 
 ---
 
-## Features
+## 📌 Overview
 
-* Convert numbers between any bases (2 to 36)
-* Instant conversion using JavaScript (no heavy API dependency)
-* Fetch a random fact related to the converted number
-* Clean and user-friendly UI
-* Fast and responsive
+The **Base Conversion Project** is a fully interactive web application that allows users to convert numbers between different bases (from Base 2 to Base 36).
 
 ---
 
-## Tech Stack
+## ✨ Features
 
-* **Frontend:** HTML, CSS, JavaScript
-* **API (optional):** math.tools (for base conversion or number facts)
-* **Alternative:** Local JavaScript logic for conversion
+### 🔄 Base Conversion
 
----
-
-## How It Works
-
-1. User enters:
-
-   * A number
-   * Source base (e.g., 10)
-   * Target base (e.g., 2)
-
-2. The app:
-
-   * Converts the number using JavaScript:
-
-     ```js
-     parseInt(number, fromBase).toString(toBase)
-     ```
-   * Displays the converted result
-
-3. Then:
-
-   * Fetches a random fact about the number
-   * Displays it below the result
+* Supports conversion between **Base 2 to Base 36**
+* Uses **JavaScript logic (no external API)**
+* Fast and works offline
 
 ---
 
-## API Usage 
+### 🔍 Search Functionality
 
-### Base Conversion API
-
-```
-GET https://api.math.tools/numbers/base?number=345&from=10&to=2
-```
-
-### Example Fetch:
+* Users can search previous conversions
+* Implemented using:
 
 ```js
-fetch(`https://api.math.tools/numbers/base?number=${num}&from=${from}&to=${to}`)
-  .then(res => res.json())
-  .then(data => console.log(data.contents.answer));
-```
-
-
-## Installation
-
-1. Clone the repository:
-
-```
-git clone https://github.com/your-username/base-converter.git
-```
-
-2. Open the project:
-
-```
-cd base-converter
-```
-
-3. Run:
-
-* Open `index.html` in your browser
-
----
-
-## 💡 Future Improvements
-
-* Add history of conversions
-* Add dark/light mode toggle
-* Support large numbers (BigInt)
-* Better UI animations
-* Offline number facts dataset
-
----
-
-## Preview
-
-```
-Input: 45 (Base 10 → Base 2)
-Output: 101101
-Fact: 45 is a triangular number.
+array.filter()
 ```
 
 ---
 
-## Contributing
+### 🎯 Filtering
 
-Feel free to fork this project and submit pull requests.
+* Filter results based on:
 
----
-
-## License
-
-This project is open-source and available under the MIT License.
+  * Specific base (e.g., Base 10)
+* Helps in narrowing down data quickly
 
 ---
 
-## Acknowledgements
+### 🔽 Sorting
 
-* math.tools API
-* Numbers API
-* JavaScript built-in functions
+* Sort conversion results in ascending order
+* Implemented using:
+
+```js
+array.sort()
+```
 
 ---
+
+### ⭐ Favorite Button (Interaction)
+
+* Users can mark conversions as favorites
+* Toggle between:
+
+  * ⭐ Favorite
+  * ☆ Not Favorite
+* Implemented using:
+
+```js
+array.map()
+```
+
+---
+
+### 🌙 Dark / Light Mode
+
+* Toggle between themes for better user experience
+* Improves accessibility and UI interaction
+
+---
+
+### 📜 Conversion History
+
+* Stores all previous conversions dynamically
+* Displays:
+
+  * Input number
+  * Base conversion
+  * Result
+
+---
+
+## 🧠 Technical Highlights
+
+* ✅ Uses **Array Higher-Order Functions**
+
+  * `map()`
+  * `filter()`
+  * `sort()`
+* Optimized client-side computation
+* Fully dynamic DOM manipulation
+
+---
+
+## 🛠️ Tech Stack
+
+* HTML
+* CSS
+* JavaScript
+
+---
+
+## 🚀 How It Works
+
+1. Enter a number
+2. Select input base and target base
+3. Click **Convert**
+4. View result instantly
+5. Use search, sort, filter, and favorite features
+
+---
+
